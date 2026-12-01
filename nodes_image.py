@@ -1691,7 +1691,7 @@ class ResizeImageMaskAlt(io.ComfyNode):
                         "megapixels",
                         default=overrides.get("nodes_image", "shared", "megapixels", default=1.0),
                         min=0.0,
-                        max=16.0,
+                        max=99.9,
                         step=0.01,
                         tooltip=(
                             "Target total megapixels. "
@@ -1813,7 +1813,7 @@ class ResizeImageMaskAlt(io.ComfyNode):
                         "multiplier",
                         default=overrides.get("nodes_image", "shared", "multiplier", default=1.0),
                         min=0.01,
-                        max=8.0,
+                        max=99.9,
                         step=0.01,
                         tooltip=(
                             "Scale factor. "
